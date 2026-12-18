@@ -27,8 +27,5 @@ def main(new_width=100):
 
     print(ascii_image)
 
-    with open("ascii_image.txt", "w", encoding="utf-8") as f:
-        f.write(ascii_image)
-
 if __name__ == "__main__":
     main()
